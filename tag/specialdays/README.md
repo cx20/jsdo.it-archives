@@ -25,6 +25,12 @@ jsdo.it archives
 <td><a href="https://cx20.github.io/jsdo.it-archives/cx20/HappyNewYear2021" title="Happy New Year 2021"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/HappyNewYear2021.jpg" width="200" height="200"></a></td>
 </tr>
 <tr>
+<td><a href="https://cx20.github.io/jsdo.it-archives/cx20/HappyNewYear2022" title="Happy New Year 2022"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/HappyNewYear2022.jpg" width="200" height="200"></a></td>
+<td><a href="https://cx20.github.io/jsdo.it-archives/cx20/HappyNewYear2023" title="Happy New Year 2023"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/HappyNewYear2023.jpg" width="200" height="200"></a></td>
+<td><a href="https://cx20.github.io/jsdo.it-archives/cx20/HappyNewYear2026" title="Happy New Year 2026"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/HappyNewYear2026.jpg" width="200" height="200"></a></td>
+<td><a href="https://cx20.github.io/jsdo.it-archives/cx20/HappyNewYear2027" title="Happy New Year 2027"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/HappyNewYear2027.jpg" width="200" height="200"></a></td>
+</tr>
+<tr>
 <td><a href="https://cx20.github.io/jsdo.it-archives/cx20/HappyValentinesDay2014" title="Happy Valentine's Day 2014"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/8meZ.jpg" width="200" height="200"></a></td>
 <td><a href="https://cx20.github.io/jsdo.it-archives/cx20/HappyValentinesDay2014ver2" title="某チョコを落下させてみるテスト"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/1poK.jpg" width="200" height="200"></a></td>
 <td><a href="https://cx20.github.io/jsdo.it-archives/cx20/LastDayOfWinter2015" title="Three.js + Oimo.js で豆まきしてみるテスト"><img src="https://cx20.github.io/jsdo.it-archives/screenshot/rJXX.jpg" width="200" height="200"></a></td>
